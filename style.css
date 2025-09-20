@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fbffcf;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    color: #7b421e;
+}
+
+h3 {
+    color: #b4924e;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: #9a9429;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7b421e;
+}
+
+#resultado, #rsuma {
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: #333;
+}
+#rsuma {
+    font-style: oblique;
+    font-weight: 600;
+}
